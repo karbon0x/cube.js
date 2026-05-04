@@ -28,7 +28,7 @@
     "moment": "^2.24.0",
     "moment-timezone": "^0.5.27",
     "ramda": "^0.27.0",
-    "uuid": "^3.3.3"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "eslint": "^6.8.0",
