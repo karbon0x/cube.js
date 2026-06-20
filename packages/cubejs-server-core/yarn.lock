@@ -837,10 +837,10 @@
     exec-sh "^0.3.2"
     minimist "^1.2.0"
 
-"@cubejs-backend/api-gateway@^0.20.10":
-  version "0.20.10"
-  resolved "https://registry.yarnpkg.com/@cubejs-backend/api-gateway/-/api-gateway-0.20.10.tgz#bb5dbb10abed81a23f7cd8562530d62c8730586b"
-  integrity sha512-o4HYtLei8Ec8beFHaSqEeLp06q9SFMY6hsptNVgCP96rCy1Nx22g/ndgIFjxi2OAPynqWEalVTgT7XZac319DA==
+"@cubejs-backend/api-gateway@^0.20.11":
+  version "0.20.11"
+  resolved "https://registry.yarnpkg.com/@cubejs-backend/api-gateway/-/api-gateway-0.20.11.tgz#7f5f3d6eccf72a2cef3e99e0230a301bc194ccc1"
+  integrity sha512-ID49Y946y2hJxyyoUdIj+/+y3wwUFeOSCdNfw7e2Ob5Y98T/+a1mfJh/r+NRg4BwldfIT+q1By2YwwjMw0em8w==
   dependencies:
     "@hapi/joi" "^15.1.1"
     body-parser "^1.19.0"
@@ -861,10 +861,10 @@
     ramda "^0.27.0"
     redis "^3.0.2"
 
-"@cubejs-backend/schema-compiler@^0.20.9":
-  version "0.20.9"
-  resolved "https://registry.yarnpkg.com/@cubejs-backend/schema-compiler/-/schema-compiler-0.20.9.tgz#9120fb3dab27d17467da179aa2d7053459ae7d4e"
-  integrity sha512-mlkiQpwduXv2OaAMpvj4gZ/16iwrm2Stq2K4/gPVfIdGL1TBN+s/0D8l8TzPrH2GH83E1XEzwhyiWJ7wJplTzQ==
+"@cubejs-backend/schema-compiler@^0.20.11":
+  version "0.20.13"
+  resolved "https://registry.yarnpkg.com/@cubejs-backend/schema-compiler/-/schema-compiler-0.20.13.tgz#608f15af8d1a19cdce6d7e6031cb4331470ecab2"
+  integrity sha512-aM7jZoAEVwtcXlQKs9Nyzhkgoa0rdyIA5SrXFSXVBdBP1LmISjL+N/6vLOfkmztxbfH8cW7PlmwOFqTc/wKkVw==
   dependencies:
     "@babel/generator" "^7.4.0"
     "@babel/parser" "^7.4.2"
@@ -6390,9 +6390,9 @@ write@1.0.3:
     mkdirp "^0.5.1"
 
 ws@^5.2.0:
-  version "5.2.2"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-5.2.2.tgz#dffef14866b8e8dc9133582514d1befaf96e980f"
-  integrity sha512-jaHFD6PFv6UgoIVda6qZllptQsMlDEJkTQcybzzXDYM1XO9Y8em691FGMPmM46WGyLU4z9KMgQN+qrux/nhlHA==
+  version "5.2.5"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-5.2.5.tgz#41d693f6502b7a020349cfa220a6799a7f13335c"
+  integrity sha512-G0gACQIjFmv7NqpaOAXEpe9nEtRYD6ZCy2Ip/B4EzR08qEwnf/wYJoQd3cjosPdnJsHkeh0j2tzOaIBZIOC1yA==
   dependencies:
     async-limiter "~1.0.0"
 
